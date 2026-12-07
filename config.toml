@@ -1,0 +1,4 @@
+# KakaoTalk CLI Configuration
+# Replace the user_id with your actual KakaoTalk user ID
+
+user_id = 254565351

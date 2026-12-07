@@ -1,0 +1,14 @@
+[project]
+name = "kktk"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "click>=8.3.1",
+    "sqlcipher3>=0.6.2",
+    "wcwidth>=0.5.3",
+]
+
+[tool.pyright]
+reportMissingTypeStubs = true

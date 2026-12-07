@@ -1,0 +1,8 @@
+# KakaoTalk CLI Configuration
+# Replace the user_id with your actual KakaoTalk user ID
+
+user_id = 123456789
+
+# Optional: Specify device UUID
+# If not provided, it will be automatically retrieved from the system
+# device_uuid = "00000000-0000-0000-0000-000000000000"
